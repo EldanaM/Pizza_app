@@ -1,0 +1,22 @@
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 16px;
+  font-size: 1.1rem;
+  border: 2px solid #e63939;
+  border-radius: 50px;
+  margin-bottom: 30px;
+}
+
+.catalog {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
